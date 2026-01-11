@@ -1,4 +1,4 @@
-// meta={"simUrl":"https://trg-arcade.userpxt.io/v2.0.63/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.0","target":"arcade","targetVersion":"2.0.63"}
+// meta={"simUrl":"https://trg-arcade.userpxt.io/v2.0.63/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.1","target":"arcade","targetVersion":"2.0.63","repo":"oliversalt555-tech/arrow-battle-2-4-player"}
 // total=2410398 new=23.74% cached=72.07% other=4.19%
 (function (ectx) {
 'use strict';
@@ -576,7 +576,7 @@ const pxsim_pxtrt = pxsim.pxtrt;
 const pxsim_numops = pxsim.numops;
 
 
-function _main___P25836(s) {
+function _main___P25871(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -1331,13 +1331,13 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-_main___P25836.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"pxt_modules/Makey Makey Keymappings/main.ts","functionName":"<main>","argumentNames":[]}
-_main___P25836.continuations = [ 52,53,54,55 ]
+_main___P25871.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"pxt_modules/Makey Makey Keymappings/main.ts","functionName":"<main>","argumentNames":[]}
+_main___P25871.continuations = [ 52,53,54,55 ]
 
-function _main___P25836_mk(s) {
+function _main___P25871_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: _main___P25836, depth: s.depth + 1,
+        parent: s, fn: _main___P25871, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   tmp_1: undefined,
@@ -66500,5 +66500,5 @@ const sprites_BaseSpriteSayRenderer__C2273_VT = mkVTable({
 
 const breakpoints = setupDebugger(1, ["transparency16___5109","Arrow___5104","arrow___5106","arrow_list___5107"])
 
-return _main___P25836
+return _main___P25871
 })
